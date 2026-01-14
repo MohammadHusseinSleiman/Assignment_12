@@ -22,10 +22,17 @@ class Car{
 }
 
 $car1 = new Car();
-$car1->_construct(1, "Toyota", "Black");
-echo "<hr>";
+$car1->number = 1;
+$car1->brand = "Toyota";
+$car1->color = "Black";
 
 $car2 = new Car();
-$car2->_construct(2, "Marcedes", "Grey");
+$car2->number = 2;
+$car2->brand = "Marcedes";
+$car2->color = "Grey";
+
+$car1->display();
+echo "<hr>";
+$car2->display();
 
 ?>
