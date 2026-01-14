@@ -15,6 +15,10 @@ class Car{
     public function display() {
         echo "Car $this->number:<br>brand: $this->brand<br>color: $this->color<br>";
     }
+    
+    public function _destruct() {
+        echo "Destroying car: $this->brand";
+    }
 }
 
 ?>
