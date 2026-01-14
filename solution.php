@@ -11,6 +11,10 @@ class Car{
         $this->color = $color;
         echo "Creating car: $this->brand";
     }
+
+    public function display() {
+        echo "Car $this->number:<br>brand: $this->brand<br>color: $this->color<br>";
+    }
 }
 
 ?>
